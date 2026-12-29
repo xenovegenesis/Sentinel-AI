@@ -1,1 +1,75 @@
-🌌 Sentinel AI Hub: Project Executive SummaryOverviewSentinel AI is an advanced, multi-domain web application engineered for autonomous subsea hazard analysis, multimodal disaster intelligence, search and rescue (SAR) telemetry tracking, and adaptive educational support. Built on a high-performance Streamlit architecture and powered by Google Gemini models via the OpenRouter API gateway, the platform bridges the gap between critical emergency response operations and intelligent technical analysis.Key Operational Modules1. 🚨 Tactical Disaster & Subsea CommandMultimodal Visual Assessment: Uploads incident or aquatic imagery (such as coastal floods, tsunamis, or subsea infrastructure breaches) to receive instant, structured tactical briefings and priority action items.Optical Spectrum De-Watering: Features an advanced restoration pipeline (utilizing OpenCV CLAHE and NumPy percentile stretching) to reverse underwater color attenuation, restoring red-gain and clarity to murky subsea footage.Geospatial & Acoustic Intelligence: Integrates interactive Folium maps for precise incident coordinate plotting, along with hydrophone acoustic spectrogram analysis to diagnose structural leaks or engine cavitation.Automated Voice Dispatches: Generates synthesized audio broadcast feeds via gTTS for rapid emergency responder communication.2. 🧭 Subsea Telemetry & SAR Drift EngineHydrostatic & Gas Physiology Calculator: Computes real-time hydrostatic pressure (in bars and PSI) and oxygen partial pressure ($P_{\text{O}_2}$) based on user-defined operating depths and gas mixes, automatically flagging oxygen toxicity or extreme pressure risks.SAR Ocean Current Vector Drift Calculator: Uses navigational vectors (current speed, heading, and elapsed drift time) to project target coordinates and trace rescue trajectories on dynamic maps.3. 🛡️ Subsea & Emergency Survival GuideProvides instant-access crisis protocols for high-risk scenarios, including coastal flood evacuations, submerged vehicle escapes, and industrial hazard isolation.4. 🧠 AI Study & MindMap SuiteAdaptive Learning Engine: Analyzes uploaded textbook chapters, notes, or technical documentation to produce executive summaries, key terminology breakdowns, and self-test quiz questions.Interactive Graphviz Mind Maps: Automatically parses text input into structured JSON hierarchies and renders dynamic, interactive visual mind maps to accelerate technical comprehension.Technical Architecture & Tech StackFrontend & Framework: Streamlit (with customized dark-space CSS styling and responsive multi-column layouts).AI & Intelligence Gateway: OpenRouter API integrating Google Gemini models (gemini-2.5-flash and gemini-2.5-flash-lite) for fast, low-latency multimodal reasoning.Computer Vision & Signal Processing: OpenCV, NumPy, SciPy (for acoustic spectrogram generation), and Matplotlib.Geospatial & Audio: Folium, streamlit-folium, and gTTS.
+# Sentinel AI
+
+### Intelligent Disaster Response | Subsea Intelligence | Adaptive Learning
+
+Sentinel AI is a multi-domain intelligent web application designed for subsea hazard analysis, multimodal disaster intelligence, search and rescue (SAR) telemetry, and adaptive educational support.
+
+Built using **Streamlit** and powered by **Google Gemini models through OpenRouter**, Sentinel AI combines AI-driven analysis with computer vision, geospatial intelligence, acoustic signal processing, and interactive learning tools.
+
+---
+
+## Core Features
+
+### 1. Disaster Intelligence & Subsea Command
+
+Tools for analysing emergency situations and interpreting underwater environments.
+
+- **Multimodal Visual Assessment:** Analyses uploaded incident and aquatic imagery, including coastal floods, tsunamis, and subsea infrastructure breaches, generating structured briefings and priority action items.
+- **Underwater Image Restoration:** Uses OpenCV CLAHE and NumPy percentile stretching to improve underwater image visibility and compensate for colour attenuation.
+- **Geospatial Intelligence:** Integrates interactive Folium maps for incident coordinate plotting and location visualisation.
+- **Acoustic Analysis:** Generates hydrophone spectrograms to assist in analysing acoustic patterns associated with structural leaks and engine cavitation.
+- **Automated Voice Dispatches:** Generates audio broadcasts using gTTS for emergency communication.
+
+### 2. Subsea Telemetry & Search and Rescue
+
+A collection of computational tools for subsea analysis and rescue trajectory estimation.
+
+- **Hydrostatic Pressure Calculator:** Calculates pressure in bars and PSI based on operating depth.
+- **Gas Physiology Calculator:** Computes oxygen partial pressure (PO₂) for specified gas mixtures and identifies potentially hazardous values.
+- **SAR Drift Engine:** Estimates target drift using ocean-current speed, heading, and elapsed time.
+- **Rescue Trajectory Mapping:** Visualises projected coordinates and estimated drift paths on interactive maps.
+
+### 3. Emergency Survival Guide
+
+Provides accessible emergency information and safety protocols for various high-risk scenarios.
+
+Topics include:
+- Coastal flood evacuation.
+- Submerged vehicle emergencies.
+- Industrial hazard isolation.
+- Subsea emergency preparedness.
+
+### 4. AI Study & MindMap Suite
+
+An AI-assisted learning environment designed to make technical information easier to understand and explore.
+
+- **Adaptive Learning Engine:** Analyses uploaded textbook chapters, notes, and technical documentation.
+- **Intelligent Summaries:** Generates concise summaries and explanations of key concepts.
+- **Terminology Breakdown:** Identifies and explains important technical vocabulary.
+- **Self-Assessment Quizzes:** Generates questions to test understanding.
+- **Interactive Mind Maps:** Converts text into structured JSON hierarchies and renders visual mind maps using Graphviz.
+
+---
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend & Framework | Streamlit, Custom CSS |
+| AI & Language Models | Google Gemini 2.5 Flash, Gemini 2.5 Flash Lite |
+| AI Gateway | OpenRouter API |
+| Computer Vision | OpenCV, NumPy |
+| Scientific Computing | SciPy, Matplotlib |
+| Geospatial Visualisation | Folium, streamlit-folium |
+| Audio Generation | gTTS |
+| Mind Map Rendering | Graphviz |
+
+---
+
+## Architecture Overview
+
+Sentinel AI brings together several specialised technologies:
+
+1. **User Interface:** Streamlit provides the interactive application interface and dashboard.
+2. **AI Processing:** OpenRouter connects the application to Google Gemini models for multimodal analysis and educational assistance.
+3. **Computational Processing:** OpenCV, NumPy, and SciPy
